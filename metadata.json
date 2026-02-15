@@ -1,0 +1,8 @@
+{
+  "name": "SATYAM AI",
+  "description": "An advanced, intelligent, and polite AI assistant created by Satyam Kumar, featuring voice support, image generation, and multi-modal file analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
